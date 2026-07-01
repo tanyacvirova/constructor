@@ -20,7 +20,7 @@
 
 ## 2. Общие правила
 
-- Delimiter CSV: `,`; decimal: `.`
+- Delimiter CSV: `;`; decimal: `.`
 - Filename:
   - slice: `{problemSlug}_{indicatorSlug}_slice_{YYYYMMDD}.{ext}`
   - indicator: `{problemSlug}_{indicatorSlug}_full_{YYYYMMDD}.{ext}`
